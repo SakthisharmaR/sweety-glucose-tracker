@@ -6,7 +6,7 @@ import {
 } from "react-router-dom";
 
 import { Toaster } from "react-hot-toast";
-
+import Readings from "./pages/Readings";
 import {
     AuthProvider,
     useAuth
@@ -63,7 +63,11 @@ export default function App() {
                             <Dashboard />
                         </ProtectedRoute>
                     } />
-
+                    <Route path="/readings" element={
+    <ProtectedRoute>
+        <Readings />
+    </ProtectedRoute>
+} />
                     <Route path="*" element={
                         <Navigate to="/" replace />
                     } />

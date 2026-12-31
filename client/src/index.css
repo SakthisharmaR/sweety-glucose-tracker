@@ -1,4 +1,55 @@
+
 @import "tailwindcss";
+
+@theme {
+    --color-forest: #12372A;
+    --color-emerald: #23856D;
+    --color-mint: #DDF4E7;
+    --color-ivory: #F7F8F2;
+    --color-charcoal: #182B25;
+    --color-peach: #FBE4D6;
+
+    --font-sans: "Inter", sans-serif;
+    --font-heading: "Plus Jakarta Sans", sans-serif;
+}
+
+/* Global styling */
+
+:root {
+    font-family: "Inter", sans-serif;
+    color: #182B25;
+    background: #F7F8F2;
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+    margin: 0;
+    min-width: 320px;
+    min-height: 100vh;
+}
+
+h1, h2, h3, h4 {
+    font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+button {
+    cursor: pointer;
+}
+
+button:disabled {
+    cursor: not-allowed;
+}
+
+::selection {
+    background: #DDF4E7;
+    color: #12372A;
+}
+
+/* Authentication and form styling */
+
 .form-label {
     display: block;
     margin-bottom: 8px;
@@ -41,6 +92,8 @@
     flex-shrink: 0;
 }
 
+/* Primary buttons */
+
 .primary-button {
     display: flex;
     width: 100%;
@@ -72,20 +125,82 @@ a:focus-visible {
     outline-offset: 4px;
 }
 
+/* Reading modal styling */
+
+.sweety-dialog {
+    position: fixed;
+    inset: 0;
+    margin: auto;
+    width: calc(100% - 32px);
+    max-width: 540px;
+    max-height: calc(100dvh - 32px);
+    overflow-y: auto;
+    padding: 0;
+    border: none;
+    border-radius: 28px;
+    background: #FFFFFF;
+    color: #182B25;
+    box-shadow: 0 30px 100px rgba(18, 55, 42, 0.2);
+}
+
+.sweety-dialog.max-w-md {
+    max-width: 448px;
+}
+
+.sweety-dialog[open] {
+    animation: dialog-enter 0.25s ease-out;
+}
+
+.sweety-dialog::backdrop {
+    background: rgba(18, 43, 37, 0.5);
+    backdrop-filter: blur(5px);
+}
+
+body:has(.sweety-dialog[open]) {
+    overflow: hidden;
+}
+
+.reading-input {
+    display: block;
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid #DDE5DD;
+    border-radius: 14px;
+    background: #FFFFFF;
+    color: #182B25;
+    font-size: 14px;
+    outline: none;
+    transition: all 0.2s ease;
+}
+
+.reading-input:focus {
+    border-color: #23856D;
+    box-shadow: 0 0 0 4px rgba(35, 133, 109, 0.09);
+}
+
+/* Animations */
+
+@keyframes dialog-enter {
+    from {
+        opacity: 0;
+        transform: translateY(15px) scale(0.97);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* Accessibility */
+
 @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after {
         animation-duration: 0.01ms !important;
         transition-duration: 0.01ms !important;
     }
-}
-@theme {
-  --color-forest: #12372A;
-  --color-emerald: #23856D;
-  --color-mint: #DDF4E7;
-  --color-ivory: #F7F8F2;
-  --color-charcoal: #182B25;
-  --color-peach: #FBE4D6;
 
-  --font-sans: "Inter", sans-serif;
-  --font-heading: "Plus Jakarta Sans", sans-serif;
+    .sweety-dialog[open] {
+        animation: none;
+    }
 }
