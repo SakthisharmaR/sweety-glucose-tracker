@@ -406,9 +406,43 @@ not production network performance benchmarks.
 - Reports are intended for personal tracking,
   not medical diagnosis.
 
-## Screenshots
 
-Application screenshots will be added here.
+## Application Screenshots
+
+### Authentication
+
+| Login | Registration |
+|---|---|
+| ![Login](screenshots/login.png) | ![Registration](screenshots/register.png) |
+
+### Dashboard
+
+![Dashboard](screenshots/dashboard.png)
+
+### Glucose Readings Management
+
+![Readings](screenshots/readings.png)
+
+### Add Glucose Reading
+
+![Add Reading](screenshots/add-reading.png)
+
+### Daily Report
+
+![Daily Report](screenshots/daily-report.png)
+
+### Month-to-Date Report
+
+![MTD Report](screenshots/mtd-report.png)
+
+### Monthly Report
+
+![Monthly Report](screenshots/monthly-report.png)
+
+### Mobile Responsive Design
+
+![Mobile Responsive Design](screenshots/mobile.png)
+
 
 ## Future Improvements
 
