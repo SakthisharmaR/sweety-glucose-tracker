@@ -8,6 +8,36 @@ glucose readings.
 Built as a technical assignment for the Junior Full Stack
 Developer — JavaScript & AI position at Kenpath.
 
+
+## Live Demo
+
+- **Live Application:** https://sweety-health-tracker.netlify.app
+- **Backend API:** https://sweety-glucose-tracker-nrbf.onrender.com/api/health
+
+### Demo Credentials
+
+- **Email:** demo@example.com
+- **Password:** Demo@12345
+
+The demo account contains 240 synthetic glucose readings
+across 60 days for exploring dashboards and reports.
+
+### Cloud Deployment
+
+| Component | Platform |
+|---|---|
+| Frontend | Netlify |
+| Backend | Render |
+| Database | Neon PostgreSQL |
+| Version Control | GitHub |
+
+**Note:** The backend uses Render's free hosting tier.
+The initial request after inactivity may take longer
+due to cold starts.
+
+All demo glucose readings are synthetic and intended
+for demonstration purposes only.
+
 ## Features
 
 ### Authentication
