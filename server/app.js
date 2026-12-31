@@ -2,6 +2,7 @@ require("dotenv").config();
 
 const express = require("express");
 const cors = require("cors");
+const authRoutes = require("./routes/authRoutes");
 
 const app = express();
 
@@ -17,5 +18,7 @@ app.get("/api/health", (req, res) => {
         message: "Sweety API is running"
     });
 });
+
+app.use("/api/auth", authRoutes);
 
 module.exports = app;
