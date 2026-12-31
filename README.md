@@ -123,8 +123,8 @@ Sweety/
 ### 1. Clone the Repository
 
 ```bash
-git clone <repository-url>
-cd Sweety
+git clone https://github.com/SakthisharmaR/sweety-glucose-tracker.git
+cd sweety-glucose-tracker
 ```
 
 ### 2. Configure the Database
