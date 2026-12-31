@@ -13,7 +13,7 @@ import {
 } from "./context/AuthContext";
 
 import ProtectedRoute from "./components/ProtectedRoute";
-
+import Reports from "./pages/Reports";
 import Login from "./pages/Login";
 import Register from "./pages/Register";
 import Dashboard from "./pages/Dashboard";
@@ -66,6 +66,11 @@ export default function App() {
                     <Route path="/readings" element={
     <ProtectedRoute>
         <Readings />
+    </ProtectedRoute>
+} />
+<Route path="/reports" element={
+    <ProtectedRoute>
+        <Reports />
     </ProtectedRoute>
 } />
                     <Route path="*" element={
